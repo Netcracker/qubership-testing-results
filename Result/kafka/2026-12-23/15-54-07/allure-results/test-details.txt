@@ -17,5 +17,5 @@ Status       | Test Name
 ✅ PASSED | Test Topic Change
 ✅ PASSED | Check JMX Metrics
 ✅ PASSED | Test Rebalance Topic
-✅ PASSED | Kafka Is Down Alert
+✅ PASSED (2 retries) | Kafka Is Down Alert
 ✅ PASSED | Test Kafka CR Properties Are Applied To Brokers

@@ -11,8 +11,8 @@
     "coverage": 100.00
   },
   "execution_info": {
-    "execution_date": "2026-12-23 16:08:12",
-    "timestamp": "2026-12-23 16:08:12 UTC",
+    "execution_date": "2026-12-23 16:12:28",
+    "timestamp": "2026-12-23 16:12:28 UTC",
     "environment_name": "kafka",
     "atp_report_view_ui_url": "https://example.com",
     "allure_report_url": "${ATP_REPORT_VIEW_UI_URL}/Report/kafka/2026-12-23/15-54-07/allure-report/index.html"
@@ -104,7 +104,7 @@
       "emoji": "✅"
     },
     {
-      "status": "PASSED",
+      "status": "PASSED (2 retries)",
       "test_name": "Kafka Is Down Alert",
       "emoji": "✅"
     },
@@ -124,11 +124,11 @@
     "TEST_OVERALL_STATUS": "PASSED",
     "TEST_FAILURE_RATE": "0.00",
     "TEST_COVERAGE": "100.00",
-    "EXECUTION_DATE": "2026-12-23 16:08:12",
+    "EXECUTION_DATE": "2026-12-23 16:12:28",
     "ENVIRONMENT_NAME": "kafka",
     "ATP_REPORT_VIEW_UI_URL": "https://example.com",
     "ALLURE_REPORT_URL": "${ATP_REPORT_VIEW_UI_URL}/Report/kafka/2026-12-23/15-54-07/allure-report/index.html",
-    "TIMESTAMP": "2026-12-23 16:08:12 UTC"
+    "TIMESTAMP": "2026-12-23 16:12:28 UTC"
   },
   "environment_variables_description": {
     "description": "Variables used in email notification json file",
