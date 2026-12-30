@@ -1,0 +1,325 @@
+{
+  "test_results": {
+    "overall_status": "PASSED",
+    "pass_rate": 100.00,
+    "pass_rate_rounded": 100,
+    "total_count": 52,
+    "passed_count": 19,
+    "failed_count": 0,
+    "skipped_count": 33,
+    "failure_rate": 0.00,
+    "coverage": 100.00
+  },
+  "execution_info": {
+    "execution_date": "2026-12-30 01:29:56",
+    "timestamp": "2026-12-30 01:29:56 UTC",
+    "environment_name": "kafka",
+    "atp_report_view_ui_url": "https://example.com",
+    "allure_report_url": "${ATP_REPORT_VIEW_UI_URL}/Report/kafka/2026-12-30/01-16-45/allure-report/index.html"
+  },
+  "test_details": [
+    {
+      "status": "PASSED",
+      "test_name": "Test Topic Deletion",
+      "emoji": "✅"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Deploy Kafka In Active-Standby Mode",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Upgrade From N1 Release To Latest Sprint",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Full Backup And Restore",
+      "emoji": "✅"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Kafka Monitoring In Grafana",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Check Unclean Leader Election Metric",
+      "emoji": "✅"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Clean Install Previous Sprint S3",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Clean Install Previous Sprint",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Kafka Is Down Alert",
+      "emoji": "✅"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Upgrade Latest Sprint Diff Params",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Upgrade From N2 Release To Latest Sprint",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Test Producing And Consuming Data",
+      "emoji": "✅"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Upgrade Latest Sprint DRD TLS Certs",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Delete Backup By ID",
+      "emoji": "✅"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Migration From Previous Sprint Non-TLS To Latest Sprint TLS",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Check Topics Config Replication Via Backup Daemon",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Full Backup And Restore From Timestamp",
+      "emoji": "✅"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Clean Install Latest Sprint TLS ZooKeeper TLS",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Find Backup",
+      "emoji": "✅"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Clean Install Latest Sprint Consul Integration KRaft CruiseControl Full-AT",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Check Replication Between Two Independent Kafka Clusters",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Clean Install N1 Release",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Test Rebalance Topic",
+      "emoji": "✅"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Clean Install Latest Sprint Zoo+Kafka Infra Passport",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Installation To The AWS Public Cloud",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Test Kafka CR Properties Are Applied To Brokers",
+      "emoji": "✅"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Granular Backup And Restore",
+      "emoji": "✅"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Clean Install Latest Sprint DRD TLS Secrets",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Not Evictable Backup",
+      "emoji": "✅"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Clean Install Previous Sprint Restricted",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Kafka Is Degraded Alert",
+      "emoji": "✅"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Clean Install Latest Sprint Restricted",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Check Replication Between Active And Standby Side",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Upgrade From Previous Sprint To Latest Sprint S3",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Clean Install Previous Sprint Non-TLS",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Clean Install Latest Sprint Non-KRaft Schema",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Installation To The OpenShift Cloud",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Find Backup By Timestamp",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Test Topic Creation",
+      "emoji": "✅"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Upgrade From Previous Sprint To Latest Sprint Restricted",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Check Kafka Backup-Daemon Health In Grafana",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Deploy Kafka With Custom Labels",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Full Backup And Granular Restore",
+      "emoji": "✅"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Granular Backup And Restore By Topic Regex",
+      "emoji": "✅"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Check JMX Metrics",
+      "emoji": "✅"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Clean Install Latest Sprint",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Upgrade From Previous Sprint To Latest Sprint",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Migration Latest Sprint To KRaft Schema",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Switchover Changes The Active And Standby Side",
+      "emoji": "⚠️"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Test Container Hardening",
+      "emoji": "✅"
+    },
+    {
+      "status": "PASSED",
+      "test_name": "Test Topic Change",
+      "emoji": "✅"
+    },
+    {
+      "status": "SKIPPED",
+      "test_name": "Clean Install N2 Release",
+      "emoji": "⚠️"
+    }
+  ],
+  "environment_variables": {
+    "TEST_PASS_RATE": "100.00",
+    "TEST_PASS_RATE_ROUNDED": "100",
+    "TEST_TOTAL_COUNT": "52",
+    "TEST_PASSED_COUNT": "19",
+    "TEST_FAILED_COUNT": "0",
+    "TEST_SKIPPED_COUNT": "33",
+    "TEST_OVERALL_STATUS": "PASSED",
+    "TEST_FAILURE_RATE": "0.00",
+    "TEST_COVERAGE": "100.00",
+    "EXECUTION_DATE": "2026-12-30 01:29:56",
+    "ENVIRONMENT_NAME": "kafka",
+    "ATP_REPORT_VIEW_UI_URL": "https://example.com",
+    "ALLURE_REPORT_URL": "${ATP_REPORT_VIEW_UI_URL}/Report/kafka/2026-12-30/01-16-45/allure-report/index.html",
+    "TIMESTAMP": "2026-12-30 01:29:56 UTC"
+  },
+  "environment_variables_description": {
+    "description": "Variables used in email notification json file",
+    "variables": {
+      "TEST_OVERALL_STATUS": "Overall test status (PASSED/PARTIAL/FAILED)",
+      "TEST_PASS_RATE": "Pass rate percentage with 2 decimal places",
+      "TEST_TOTAL_COUNT": "Total number of tests",
+      "TEST_PASSED_COUNT": "Number of passed tests",
+      "TEST_FAILED_COUNT": "Number of failed tests",
+      "TEST_SKIPPED_COUNT": "Number of skipped tests",
+      "TEST_FAILURE_RATE": "Failure rate percentage",
+      "TEST_COVERAGE": "Test coverage percentage",
+      "EXECUTION_DATE": "Test execution date and time",
+      "ENVIRONMENT_NAME": "Environment name (dev/staging/prod)",
+      "ATP_REPORT_VIEW_UI_URL": "Base URL for viewing reports",
+      "ALLURE_REPORT_URL": "Full URL to Allure report",
+      "TIMESTAMP": "Current timestamp",
+      "TEST_DETAILS": "Details of all tests"
+    }
+  },
+  "status_logic": {
+    "description": "Logic for determining overall test status",
+    "rules": {
+      "PASSED": "100% of tests passed successfully",
+      "PARTIAL": "80-99% of tests passed successfully",
+      "FAILED": "Less than 80% of tests passed successfully"
+    }
+  }
+}

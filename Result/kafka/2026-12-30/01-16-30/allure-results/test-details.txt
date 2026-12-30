@@ -1,0 +1,54 @@
+Status       | Test Name
+------------ | ------------------------------------------------------------
+✅ PASSED | Test Topic Deletion
+⚠️ SKIPPED | Deploy Kafka In Active-Standby Mode
+⚠️ SKIPPED | Upgrade From N1 Release To Latest Sprint
+✅ PASSED | Full Backup And Restore
+⚠️ SKIPPED | Kafka Monitoring In Grafana
+✅ PASSED | Check Unclean Leader Election Metric
+⚠️ SKIPPED | Clean Install Previous Sprint S3
+⚠️ SKIPPED | Clean Install Previous Sprint
+✅ PASSED | Kafka Is Down Alert
+⚠️ SKIPPED | Upgrade Latest Sprint Diff Params
+⚠️ SKIPPED | Upgrade From N2 Release To Latest Sprint
+✅ PASSED | Test Producing And Consuming Data
+⚠️ SKIPPED | Upgrade Latest Sprint DRD TLS Certs
+✅ PASSED | Delete Backup By ID
+⚠️ SKIPPED | Migration From Previous Sprint Non-TLS To Latest Sprint TLS
+⚠️ SKIPPED | Check Topics Config Replication Via Backup Daemon
+✅ PASSED | Full Backup And Restore From Timestamp
+⚠️ SKIPPED | Clean Install Latest Sprint TLS ZooKeeper TLS
+✅ PASSED | Find Backup
+⚠️ SKIPPED | Clean Install Latest Sprint Consul Integration KRaft CruiseControl Full-AT
+⚠️ SKIPPED | Check Replication Between Two Independent Kafka Clusters
+⚠️ SKIPPED | Clean Install N1 Release
+✅ PASSED | Test Rebalance Topic
+⚠️ SKIPPED | Clean Install Latest Sprint Zoo+Kafka Infra Passport
+⚠️ SKIPPED | Installation To The AWS Public Cloud
+✅ PASSED | Test Kafka CR Properties Are Applied To Brokers
+✅ PASSED | Granular Backup And Restore
+⚠️ SKIPPED | Clean Install Latest Sprint DRD TLS Secrets
+✅ PASSED | Not Evictable Backup
+⚠️ SKIPPED | Clean Install Previous Sprint Restricted
+✅ PASSED | Kafka Is Degraded Alert
+⚠️ SKIPPED | Clean Install Latest Sprint Restricted
+⚠️ SKIPPED | Check Replication Between Active And Standby Side
+⚠️ SKIPPED | Upgrade From Previous Sprint To Latest Sprint S3
+⚠️ SKIPPED | Clean Install Previous Sprint Non-TLS
+⚠️ SKIPPED | Clean Install Latest Sprint Non-KRaft Schema
+⚠️ SKIPPED | Installation To The OpenShift Cloud
+⚠️ SKIPPED | Find Backup By Timestamp
+✅ PASSED | Test Topic Creation
+⚠️ SKIPPED | Upgrade From Previous Sprint To Latest Sprint Restricted
+⚠️ SKIPPED | Check Kafka Backup-Daemon Health In Grafana
+⚠️ SKIPPED | Deploy Kafka With Custom Labels
+✅ PASSED | Full Backup And Granular Restore
+✅ PASSED | Granular Backup And Restore By Topic Regex
+✅ PASSED | Check JMX Metrics
+⚠️ SKIPPED | Clean Install Latest Sprint
+⚠️ SKIPPED | Upgrade From Previous Sprint To Latest Sprint
+⚠️ SKIPPED | Migration Latest Sprint To KRaft Schema
+⚠️ SKIPPED | Switchover Changes The Active And Standby Side
+✅ PASSED | Test Container Hardening
+✅ PASSED | Test Topic Change
+⚠️ SKIPPED | Clean Install N2 Release
